@@ -30,6 +30,7 @@ public sealed class SchemeController : Controller
     [Authorize(Policy = "CanSaveReadings")]
     public async Task<IActionResult> Save()
     {
+        string userName = User.Identity?.Name ?? "unknown";
         foreach (var r in _cache.GetAll())
         {
             _db.SensorSamples.Add(new SensorSample
@@ -37,7 +38,8 @@ public sealed class SchemeController : Controller
                 Topic = r.Topic,
                 Value = r.Value,
                 Unit = r.Unit,
-                MeasuredAtUtc = r.MeasuredAtUtc
+                MeasuredAtUtc = r.MeasuredAtUtc,
+                SavedBy = userName
             });
         }
         await _db.SaveChangesAsync();
