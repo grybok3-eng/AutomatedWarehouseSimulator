@@ -1,0 +1,20 @@
+@model IReadOnlyList<WarehouseScada.Core.SensorView>
+@{
+    ViewData["Title"] = "Мнемосхема складського комплексу";
+}
+
+<h2>Мнемосхема складського комплексу (Варіант 18)</h2>
+
+<div class="scheme">
+    @foreach (var s in Model)
+    {
+        <div class="sensor" data-topic="@s.Topic" style="left: @(s.X)px; top: @(s.Y)px;">
+            <div class="name">@s.Name</div>
+            <div class="value">—</div>
+        </div>
+    }
+</div>
+
+@section Scripts {
+    <script src="~/js/scheme.js"></script>
+}

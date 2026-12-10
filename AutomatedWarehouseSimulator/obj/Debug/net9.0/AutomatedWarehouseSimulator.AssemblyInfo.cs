@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AutomatedWarehouseSimulator")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+395afdabed567fb628de2b9670386b8b88068167")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+612aaf9e0e8361ebc7d862a3dddd57be89707317")]
 [assembly: System.Reflection.AssemblyProductAttribute("AutomatedWarehouseSimulator")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AutomatedWarehouseSimulator")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
