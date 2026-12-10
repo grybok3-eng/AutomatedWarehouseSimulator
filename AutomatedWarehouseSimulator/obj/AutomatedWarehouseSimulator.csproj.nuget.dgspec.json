@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\avefa\\Downloads\\лукаш прикладне программування\\WarehouseScadaSolution\\AutomatedWarehouseSimulator\\AutomatedWarehouseSimulator.csproj": {}
+    "c:\\Users\\avefa\\Downloads\\лукаш прикладне программування\\WarehouseScadaSolution\\AutomatedWarehouseSimulator\\AutomatedWarehouseSimulator.csproj": {}
   },
   "projects": {
-    "C:\\Users\\avefa\\Downloads\\лукаш прикладне программування\\WarehouseScadaSolution\\AutomatedWarehouseSimulator\\AutomatedWarehouseSimulator.csproj": {
+    "c:\\Users\\avefa\\Downloads\\лукаш прикладне программування\\WarehouseScadaSolution\\AutomatedWarehouseSimulator\\AutomatedWarehouseSimulator.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\avefa\\Downloads\\лукаш прикладне программування\\WarehouseScadaSolution\\AutomatedWarehouseSimulator\\AutomatedWarehouseSimulator.csproj",
+        "projectUniqueName": "c:\\Users\\avefa\\Downloads\\лукаш прикладне программування\\WarehouseScadaSolution\\AutomatedWarehouseSimulator\\AutomatedWarehouseSimulator.csproj",
         "projectName": "AutomatedWarehouseSimulator",
-        "projectPath": "C:\\Users\\avefa\\Downloads\\лукаш прикладне программування\\WarehouseScadaSolution\\AutomatedWarehouseSimulator\\AutomatedWarehouseSimulator.csproj",
+        "projectPath": "c:\\Users\\avefa\\Downloads\\лукаш прикладне программування\\WarehouseScadaSolution\\AutomatedWarehouseSimulator\\AutomatedWarehouseSimulator.csproj",
         "packagesPath": "C:\\Users\\avefa\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\avefa\\Downloads\\лукаш прикладне программування\\WarehouseScadaSolution\\AutomatedWarehouseSimulator\\obj\\",
+        "outputPath": "c:\\Users\\avefa\\Downloads\\лукаш прикладне программування\\WarehouseScadaSolution\\AutomatedWarehouseSimulator\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\avefa\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -43,6 +43,12 @@
       "frameworks": {
         "net9.0": {
           "targetAlias": "net9.0",
+          "dependencies": {
+            "MQTTnet": {
+              "target": "Package",
+              "version": "[5.2.0.1603, )"
+            }
+          },
           "imports": [
             "net461",
             "net462",
