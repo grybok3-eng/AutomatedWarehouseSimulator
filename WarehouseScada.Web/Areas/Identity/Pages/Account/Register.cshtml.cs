@@ -3,6 +3,7 @@ using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
+using WarehouseScada.Web.Security;
 
 namespace WarehouseScada.Web.Areas.Identity.Pages.Account;
 
@@ -65,6 +66,7 @@ public class RegisterModel : PageModel
         if (result.Succeeded)
         {
             _logger.LogInformation("User created a new account with password.");
+            await _userManager.AddToRoleAsync(user, AppRoles.Operator);
             await _signInManager.SignInAsync(user, isPersistent: false);
             return LocalRedirect(returnUrl);
         }

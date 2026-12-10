@@ -4,7 +4,7 @@ namespace WarehouseScada.Web.Services;
 
 public sealed class SchemeConfigService
 {
-    public IReadOnlyList<SensorView> GetSensors() =>
+    private readonly List<SensorView> _sensors =
     [
         new SensorView { Name = "Температура основної зони", Topic = "warehouse/1/sensors/storage/temperature", X = 70, Y = 140, Max = 19.0 },
         new SensorView { Name = "Вологість повітря", Topic = "warehouse/1/sensors/storage/humidity", X = 230, Y = 140, Max = 52.0 },
@@ -15,4 +15,19 @@ public sealed class SchemeConfigService
         new SensorView { Name = "Концентрація CO2", Topic = "warehouse/1/sensors/air/co2", X = 615, Y = 335, Max = 700.0 },
         new SensorView { Name = "Стан воріт рампи", Topic = "warehouse/1/sensors/gate/status", X = 615, Y = 425, Max = 0.5 }
     ];
+
+    public IReadOnlyList<SensorView> GetSensors() => _sensors;
+
+    public bool UpdateMax(string topic, double max)
+    {
+        foreach (var sensor in _sensors)
+        {
+            if (sensor.Topic == topic)
+            {
+                sensor.Max = max;
+                return true;
+            }
+        }
+        return false;
+    }
 }

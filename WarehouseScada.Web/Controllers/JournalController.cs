@@ -2,10 +2,11 @@ using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using WarehouseScada.Web.Data;
+using WarehouseScada.Web.Security;
 
 namespace WarehouseScada.Web.Controllers;
 
-[Authorize]
+[Authorize(Roles = AppRoles.Admin)]
 public sealed class JournalController : Controller
 {
     private readonly ApplicationDbContext _db;
