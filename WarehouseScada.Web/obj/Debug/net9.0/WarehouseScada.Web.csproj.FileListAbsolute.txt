@@ -220,7 +220,6 @@ C:\Users\avefa\Downloads\лукаш прикладне программуван�
 C:\Users\avefa\Downloads\лукаш прикладне программування\WarehouseScadaSolution\WarehouseScada.Web\obj\Debug\net9.0\compressed\nezrqnk58p-muycvpuwrr.gz
 C:\Users\avefa\Downloads\лукаш прикладне программування\WarehouseScadaSolution\WarehouseScada.Web\obj\Debug\net9.0\compressed\v0zgfp0y55-87fc7y1x7t.gz
 C:\Users\avefa\Downloads\лукаш прикладне программування\WarehouseScadaSolution\WarehouseScada.Web\obj\Debug\net9.0\compressed\yfc7ypekbg-mlv21k5csn.gz
-C:\Users\avefa\Downloads\лукаш прикладне программування\WarehouseScadaSolution\WarehouseScada.Web\obj\Debug\net9.0\compressed\asyks1j3s0-bk8hiqfwch.gz
 C:\Users\avefa\Downloads\лукаш прикладне программування\WarehouseScadaSolution\WarehouseScada.Web\obj\Debug\net9.0\compressed\8qoqywwzgx-61n19gt1b8.gz
 C:\Users\avefa\Downloads\лукаш прикладне программування\WarehouseScadaSolution\WarehouseScada.Web\obj\Debug\net9.0\compressed\3q0389j7a6-ss33dqo0m7.gz
 C:\Users\avefa\Downloads\лукаш прикладне программування\WarehouseScadaSolution\WarehouseScada.Web\obj\Debug\net9.0\compressed\tx14oxnshv-adzqkhfj0d.gz
@@ -296,3 +295,4 @@ C:\Users\avefa\Downloads\лукаш прикладне программуван�
 C:\Users\avefa\Downloads\лукаш прикладне программування\WarehouseScadaSolution\WarehouseScada.Web\obj\Debug\net9.0\WarehouseScada.Web.pdb
 C:\Users\avefa\Downloads\лукаш прикладне программування\WarehouseScadaSolution\WarehouseScada.Web\obj\Debug\net9.0\WarehouseScada.Web.genruntimeconfig.cache
 C:\Users\avefa\Downloads\лукаш прикладне программування\WarehouseScadaSolution\WarehouseScada.Web\obj\Debug\net9.0\ref\WarehouseScada.Web.dll
+C:\Users\avefa\Downloads\лукаш прикладне программування\WarehouseScadaSolution\WarehouseScada.Web\obj\Debug\net9.0\compressed\asyks1j3s0-12v2fpryyt.gz
