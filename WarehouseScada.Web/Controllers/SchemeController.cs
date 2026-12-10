@@ -1,3 +1,4 @@
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using WarehouseScada.Web.Data;
@@ -5,6 +6,7 @@ using WarehouseScada.Web.Services;
 
 namespace WarehouseScada.Web.Controllers;
 
+[Authorize]
 public sealed class SchemeController : Controller
 {
     private readonly LiveValueCache _cache;
@@ -24,7 +26,8 @@ public sealed class SchemeController : Controller
     public IActionResult Current() => Json(_cache.GetAll());
 
     [HttpPost]
-    [IgnoreAntiforgeryToken]
+    [ValidateAntiForgeryToken]
+    [Authorize(Policy = "CanSaveReadings")]
     public async Task<IActionResult> Save()
     {
         foreach (var r in _cache.GetAll())

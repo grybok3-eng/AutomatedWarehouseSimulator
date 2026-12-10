@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("WarehouseScada.Core")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5db4aa0836e15132e0f44aec0e4a53b55d61945b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1115c18924da1f728bd92583f874ba6e8bc92535")]
 [assembly: System.Reflection.AssemblyProductAttribute("WarehouseScada.Core")]
 [assembly: System.Reflection.AssemblyTitleAttribute("WarehouseScada.Core")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

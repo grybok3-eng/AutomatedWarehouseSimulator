@@ -15,6 +15,10 @@ function showReading(r) {
 async function refreshReadings() {
     try {
         const res = await fetch('/Scheme/Current');
+        if (res.redirected) {
+            window.location.reload();
+            return;
+        }
         if (!res.ok) return;
         const list = await res.json();
         for (const r of list) {
