@@ -1,9 +1,18 @@
 using WarehouseScada.Core;
+using WarehouseScada.Core.Entities;
 
 namespace WarehouseScada.Web.Services;
 
 public sealed class SchemeConfigService
 {
+    private readonly List<ActuatorView> _actuators =
+    [
+        new ActuatorView { Name = "Вентиляція", Topic = "warehouse/1/actuators/ventilation/state", Kind = "fan", X = 755, Y = 325 },
+        new ActuatorView { Name = "Охолодження", Topic = "warehouse/1/actuators/cooling/state", Kind = "water", X = 755, Y = 195 },
+        new ActuatorView { Name = "Конвеєр", Topic = "warehouse/1/actuators/conveyor/state", Kind = "fan", X = 395, Y = 365 }
+    ];
+
+    public IReadOnlyList<ActuatorView> GetActuators() => _actuators;
     private readonly List<SensorView> _sensors =
     [
         new SensorView { Name = "Температура основної зони", Topic = "warehouse/1/sensors/storage/temperature", X = 70, Y = 140, Max = 19.0 },

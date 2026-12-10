@@ -29,5 +29,31 @@ async function refreshReadings() {
     }
 }
 
+function showActuator(a) {
+    document.querySelectorAll(`.actuator[data-topic="${a.topic}"]`).forEach(el => {
+        el.classList.toggle('on', a.isOn);
+        el.classList.toggle('off', !a.isOn);
+        el.querySelector('.state').textContent = a.isOn ? 'УВІМК' : 'ВИМК';
+        el.title = a.reason;
+    });
+}
+
+async function refreshActuators() {
+    try {
+        const res = await fetch('/Scheme/Actuators');
+        if (res.redirected) {
+            window.location.reload();
+            return;
+        }
+        if (!res.ok) return;
+        const list = await res.json();
+        list.forEach(showActuator);
+    } catch (e) {
+        console.error('Помилка оновлення механізмів', e);
+    }
+}
+
 refreshReadings();
+refreshActuators();
 setInterval(refreshReadings, 1500);
+setInterval(refreshActuators, 1000);

@@ -1,6 +1,7 @@
 ﻿using System.Text;
 using System.Text.Json;
 using AutomatedWarehouseSimulator.Mqtt;
+using AutomatedWarehouseSimulator.Systems;
 using MQTTnet;
 using WarehouseScada.Core;
 
@@ -27,6 +28,13 @@ var sensorConfigs = new List<SensorConfiguration>
     new(warehouse.ConveyorSpeed, "warehouse/1/sensors/conveyor/speed", "m/s"),
     new(warehouse.Co2Level, "warehouse/1/sensors/air/co2", "ppm"),
     new(warehouse.GateStatus, "warehouse/1/sensors/gate/status", "state")
+};
+
+var actuatorConfigs = new List<ActuatorConfiguration>
+{
+    new("Вентиляція", new VentilationActuator(), warehouse.Co2Level, "warehouse/1/actuators/ventilation/state", onLevel: 650, offLevel: 550, onWhenAbove: true),
+    new("Охолодження", new CoolingActuator(), warehouse.ColdZoneTemperature, "warehouse/1/actuators/cooling/state", onLevel: 4.8, offLevel: 3.8, onWhenAbove: true),
+    new("Конвеєр", new ConveyorActuator(), warehouse.RackLoad, "warehouse/1/actuators/conveyor/state", onLevel: 85, offLevel: 92, onWhenAbove: false)
 };
 
 var factory = new MqttClientFactory();
@@ -65,6 +73,33 @@ while (continuous || iteration < maxCycles)
         Console.WriteLine($"  Published -> {cfg.Topic} {payload}");
     }
 
+    foreach (var act in actuatorConfigs)
+    {
+        string? reason = act.Evaluate();
+        bool isOn = act.Actuator.IsOn;
+        if (reason is null && act.PublishedState == isOn)
+        {
+            continue;
+        }
+
+        string payload = JsonSerializer.Serialize(new
+        {
+            isOn,
+            reason = reason ?? "initial state",
+            changedAtUtc = DateTimeOffset.UtcNow
+        });
+
+        var message = new MqttApplicationMessageBuilder()
+            .WithTopic(act.Topic)
+            .WithPayload(payload)
+            .WithRetainFlag()
+            .Build();
+
+        await mqttClient.PublishAsync(message);
+        act.PublishedState = isOn;
+        Console.WriteLine($"  Published {act.Topic} -> {payload}");
+    }
+
     if (continuous || iteration < maxCycles)
     {
         await Task.Delay(TimeSpan.FromSeconds(2));
@@ -72,4 +107,3 @@ while (continuous || iteration < maxCycles)
 }
 
 await mqttClient.DisconnectAsync();
-Console.WriteLine("\nSimulation finished cleanly.");

@@ -10,20 +10,33 @@ namespace WarehouseScada.Web.Controllers;
 public sealed class SchemeController : Controller
 {
     private readonly LiveValueCache _cache;
+    private readonly ActuatorStateCache _actuatorCache;
     private readonly SchemeConfigService _scheme;
     private readonly ApplicationDbContext _db;
 
-    public SchemeController(LiveValueCache cache, SchemeConfigService scheme, ApplicationDbContext db)
+    public SchemeController(
+        LiveValueCache cache,
+        ActuatorStateCache actuatorCache,
+        SchemeConfigService scheme,
+        ApplicationDbContext db)
     {
         _cache = cache;
+        _actuatorCache = actuatorCache;
         _scheme = scheme;
         _db = db;
     }
 
-    public IActionResult Index() => View(_scheme.GetSensors());
+    public IActionResult Index()
+    {
+        ViewBag.Actuators = _scheme.GetActuators();
+        return View(_scheme.GetSensors());
+    }
 
     [HttpGet]
     public IActionResult Current() => Json(_cache.GetAll());
+
+    [HttpGet]
+    public IActionResult Actuators() => Json(_actuatorCache.GetAll());
 
     [HttpPost]
     [ValidateAntiForgeryToken]

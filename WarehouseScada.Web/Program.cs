@@ -69,6 +69,7 @@ builder.Services.AddAuthorization(options =>
     });
 });
 builder.Services.AddSingleton<LiveValueCache>();
+builder.Services.AddSingleton<ActuatorStateCache>();
 builder.Services.AddSingleton<SchemeConfigService>();
 builder.Services.AddHostedService<MqttListener>();
 
