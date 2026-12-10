@@ -1,4 +1,5 @@
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
 using WarehouseScada.Web.Data;
 using WarehouseScada.Web.Services;
 
@@ -24,7 +25,7 @@ public sealed class SchemeController : Controller
 
     [HttpPost]
     [IgnoreAntiforgeryToken]
-    public IActionResult Save()
+    public async Task<IActionResult> Save()
     {
         foreach (var r in _cache.GetAll())
         {
@@ -36,16 +37,16 @@ public sealed class SchemeController : Controller
                 MeasuredAtUtc = r.MeasuredAtUtc
             });
         }
-        _db.SaveChanges();
+        await _db.SaveChangesAsync();
         return RedirectToAction("History");
     }
 
-    public IActionResult History()
+    public async Task<IActionResult> History()
     {
-        var samples = _db.SensorSamples
+        var samples = await _db.SensorSamples
             .OrderByDescending(s => s.Id)
             .Take(50)
-            .ToList();
+            .ToListAsync();
         return View(samples);
     }
 }

@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("WarehouseScada.Web")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9b5fac2e20ea7dacc066412f63aa1e83846ca64d")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5db4aa0836e15132e0f44aec0e4a53b55d61945b")]
 [assembly: System.Reflection.AssemblyProductAttribute("WarehouseScada.Web")]
 [assembly: System.Reflection.AssemblyTitleAttribute("WarehouseScada.Web")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
