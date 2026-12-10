@@ -8,7 +8,8 @@
     ".NETCoreApp,Version=v9.0": {
       "AutomatedWarehouseSimulator/1.0.0": {
         "dependencies": {
-          "MQTTnet": "5.2.0.1603"
+          "MQTTnet": "5.2.0.1603",
+          "WarehouseScada.Core": "1.0.0"
         },
         "runtime": {
           "AutomatedWarehouseSimulator.dll": {}
@@ -19,6 +20,14 @@
           "lib/net8.0/MQTTnet.dll": {
             "assemblyVersion": "5.2.0.1603",
             "fileVersion": "5.2.0.1603"
+          }
+        }
+      },
+      "WarehouseScada.Core/1.0.0": {
+        "runtime": {
+          "WarehouseScada.Core.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
           }
         }
       }
@@ -36,6 +45,11 @@
       "sha512": "sha512-iNuWVo/568aRo2ExEN2qkC4J5b07ckKqt+9Uok2kIbbK7PMBsXvYiKVENPHmOBWFB5ExhlNQb/qQ8M9/IYRTdQ==",
       "path": "mqttnet/5.2.0.1603",
       "hashPath": "mqttnet.5.2.0.1603.nupkg.sha512"
+    },
+    "WarehouseScada.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
     }
   }
 }

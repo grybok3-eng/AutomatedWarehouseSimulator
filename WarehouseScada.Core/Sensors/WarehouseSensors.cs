@@ -1,4 +1,4 @@
-namespace AutomatedWarehouseSimulator.Models.Sensors;
+namespace WarehouseScada.Core.Sensors;
 
 public sealed class StorageTemperatureSensor()
     : Sensor("Температура основної зони", "°C", 10.0, 25.0, 18.5);

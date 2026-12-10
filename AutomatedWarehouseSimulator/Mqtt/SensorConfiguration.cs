@@ -1,4 +1,4 @@
-using AutomatedWarehouseSimulator.Models.Sensors;
+using WarehouseScada.Core.Sensors;
 
 namespace AutomatedWarehouseSimulator.Mqtt;
 

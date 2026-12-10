@@ -1,4 +1,4 @@
-namespace AutomatedWarehouseSimulator.Models.Sensors;
+namespace WarehouseScada.Core.Sensors;
 
 public abstract class Sensor
 {

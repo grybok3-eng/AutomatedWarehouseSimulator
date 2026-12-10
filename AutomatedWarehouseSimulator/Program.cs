@@ -1,8 +1,8 @@
 ﻿using System.Text;
 using System.Text.Json;
-using AutomatedWarehouseSimulator.Models;
 using AutomatedWarehouseSimulator.Mqtt;
 using MQTTnet;
+using WarehouseScada.Core;
 
 Console.OutputEncoding = Encoding.UTF8;
 

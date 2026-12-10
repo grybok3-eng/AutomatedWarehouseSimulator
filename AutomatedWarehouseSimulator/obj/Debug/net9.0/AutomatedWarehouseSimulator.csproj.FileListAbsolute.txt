@@ -15,3 +15,5 @@ C:\Users\avefa\Downloads\лукаш прикладне программуван�
 c:\Users\avefa\Downloads\лукаш прикладне программування\WarehouseScadaSolution\AutomatedWarehouseSimulator\bin\Debug\net9.0\MQTTnet.dll
 c:\Users\avefa\Downloads\лукаш прикладне программування\WarehouseScadaSolution\AutomatedWarehouseSimulator\obj\Debug\net9.0\AutomatedWarehouseSimulator.csproj.AssemblyReference.cache
 c:\Users\avefa\Downloads\лукаш прикладне программування\WarehouseScadaSolution\AutomatedWarehouseSimulator\obj\Debug\net9.0\Automate.3B4EA089.Up2Date
+C:\Users\avefa\Downloads\лукаш прикладне программування\WarehouseScadaSolution\AutomatedWarehouseSimulator\bin\Debug\net9.0\WarehouseScada.Core.dll
+C:\Users\avefa\Downloads\лукаш прикладне программування\WarehouseScadaSolution\AutomatedWarehouseSimulator\bin\Debug\net9.0\WarehouseScada.Core.pdb

@@ -11,4 +11,8 @@
     <PackageReference Include="MQTTnet" Version="5.2.0.1603" />
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\WarehouseScada.Core\WarehouseScada.Core.csproj" />
+  </ItemGroup>
+
 </Project>

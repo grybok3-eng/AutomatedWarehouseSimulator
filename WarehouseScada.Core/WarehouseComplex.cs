@@ -1,7 +1,7 @@
-using AutomatedWarehouseSimulator.Models.Sensors;
-using AutomatedWarehouseSimulator.Models.Subsystems;
+using WarehouseScada.Core.Sensors;
+using WarehouseScada.Core.Subsystems;
 
-namespace AutomatedWarehouseSimulator.Models;
+namespace WarehouseScada.Core;
 
 public sealed class WarehouseComplex
 {

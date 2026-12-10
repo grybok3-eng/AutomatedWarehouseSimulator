@@ -1,4 +1,4 @@
-namespace AutomatedWarehouseSimulator.Models.Subsystems;
+namespace WarehouseScada.Core.Subsystems;
 
 public sealed class ClimateControlSystem
 {

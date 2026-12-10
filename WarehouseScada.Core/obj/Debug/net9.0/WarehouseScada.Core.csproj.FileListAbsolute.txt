@@ -1,0 +1,11 @@
+C:\Users\avefa\Downloads\лукаш прикладне программування\WarehouseScadaSolution\WarehouseScada.Core\bin\Debug\net9.0\WarehouseScada.Core.deps.json
+C:\Users\avefa\Downloads\лукаш прикладне программування\WarehouseScadaSolution\WarehouseScada.Core\bin\Debug\net9.0\WarehouseScada.Core.dll
+C:\Users\avefa\Downloads\лукаш прикладне программування\WarehouseScadaSolution\WarehouseScada.Core\bin\Debug\net9.0\WarehouseScada.Core.pdb
+C:\Users\avefa\Downloads\лукаш прикладне программування\WarehouseScadaSolution\WarehouseScada.Core\obj\Debug\net9.0\WarehouseScada.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\avefa\Downloads\лукаш прикладне программування\WarehouseScadaSolution\WarehouseScada.Core\obj\Debug\net9.0\WarehouseScada.Core.AssemblyInfoInputs.cache
+C:\Users\avefa\Downloads\лукаш прикладне программування\WarehouseScadaSolution\WarehouseScada.Core\obj\Debug\net9.0\WarehouseScada.Core.AssemblyInfo.cs
+C:\Users\avefa\Downloads\лукаш прикладне программування\WarehouseScadaSolution\WarehouseScada.Core\obj\Debug\net9.0\WarehouseScada.Core.csproj.CoreCompileInputs.cache
+C:\Users\avefa\Downloads\лукаш прикладне программування\WarehouseScadaSolution\WarehouseScada.Core\obj\Debug\net9.0\WarehouseScada.Core.dll
+C:\Users\avefa\Downloads\лукаш прикладне программування\WarehouseScadaSolution\WarehouseScada.Core\obj\Debug\net9.0\refint\WarehouseScada.Core.dll
+C:\Users\avefa\Downloads\лукаш прикладне программування\WarehouseScadaSolution\WarehouseScada.Core\obj\Debug\net9.0\WarehouseScada.Core.pdb
+C:\Users\avefa\Downloads\лукаш прикладне программування\WarehouseScadaSolution\WarehouseScada.Core\obj\Debug\net9.0\ref\WarehouseScada.Core.dll

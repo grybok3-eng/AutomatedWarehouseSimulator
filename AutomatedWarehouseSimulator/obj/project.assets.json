@@ -14,6 +14,16 @@
             "related": ".xml"
           }
         }
+      },
+      "WarehouseScada.Core/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v9.0",
+        "compile": {
+          "bin/placeholder/WarehouseScada.Core.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/WarehouseScada.Core.dll": {}
+        }
       }
     }
   },
@@ -34,11 +44,17 @@
         "mqttnet.nuspec",
         "nuget.png"
       ]
+    },
+    "WarehouseScada.Core/1.0.0": {
+      "type": "project",
+      "path": "../WarehouseScada.Core/WarehouseScada.Core.csproj",
+      "msbuildProject": "../WarehouseScada.Core/WarehouseScada.Core.csproj"
     }
   },
   "projectFileDependencyGroups": {
     "net9.0": [
-      "MQTTnet >= 5.2.0.1603"
+      "MQTTnet >= 5.2.0.1603",
+      "WarehouseScada.Core >= 1.0.0"
     ]
   },
   "packageFolders": {
@@ -47,11 +63,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "c:\\Users\\avefa\\Downloads\\лукаш прикладне программування\\WarehouseScadaSolution\\AutomatedWarehouseSimulator\\AutomatedWarehouseSimulator.csproj",
+      "projectUniqueName": "C:\\Users\\avefa\\Downloads\\лукаш прикладне программування\\WarehouseScadaSolution\\AutomatedWarehouseSimulator\\AutomatedWarehouseSimulator.csproj",
       "projectName": "AutomatedWarehouseSimulator",
-      "projectPath": "c:\\Users\\avefa\\Downloads\\лукаш прикладне программування\\WarehouseScadaSolution\\AutomatedWarehouseSimulator\\AutomatedWarehouseSimulator.csproj",
+      "projectPath": "C:\\Users\\avefa\\Downloads\\лукаш прикладне программування\\WarehouseScadaSolution\\AutomatedWarehouseSimulator\\AutomatedWarehouseSimulator.csproj",
       "packagesPath": "C:\\Users\\avefa\\.nuget\\packages\\",
-      "outputPath": "c:\\Users\\avefa\\Downloads\\лукаш прикладне программування\\WarehouseScadaSolution\\AutomatedWarehouseSimulator\\obj\\",
+      "outputPath": "C:\\Users\\avefa\\Downloads\\лукаш прикладне программування\\WarehouseScadaSolution\\AutomatedWarehouseSimulator\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\avefa\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -65,7 +81,11 @@
       "frameworks": {
         "net9.0": {
           "targetAlias": "net9.0",
-          "projectReferences": {}
+          "projectReferences": {
+            "C:\\Users\\avefa\\Downloads\\лукаш прикладне программування\\WarehouseScadaSolution\\WarehouseScada.Core\\WarehouseScada.Core.csproj": {
+              "projectPath": "C:\\Users\\avefa\\Downloads\\лукаш прикладне программування\\WarehouseScadaSolution\\WarehouseScada.Core\\WarehouseScada.Core.csproj"
+            }
+          }
         }
       },
       "warningProperties": {

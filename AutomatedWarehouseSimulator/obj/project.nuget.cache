@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "IAuIjFIy19U=",
+  "dgSpecHash": "coZ/RWlrous=",
   "success": true,
-  "projectFilePath": "c:\\Users\\avefa\\Downloads\\лукаш прикладне программування\\WarehouseScadaSolution\\AutomatedWarehouseSimulator\\AutomatedWarehouseSimulator.csproj",
+  "projectFilePath": "C:\\Users\\avefa\\Downloads\\лукаш прикладне программування\\WarehouseScadaSolution\\AutomatedWarehouseSimulator\\AutomatedWarehouseSimulator.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\avefa\\.nuget\\packages\\mqttnet\\5.2.0.1603\\mqttnet.5.2.0.1603.nupkg.sha512"
   ],
