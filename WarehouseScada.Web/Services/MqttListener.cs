@@ -3,6 +3,7 @@ using System.Text;
 using System.Text.Json;
 using MQTTnet;
 using WarehouseScada.Core.Entities;
+using WarehouseScada.Web.Notifications;
 
 namespace WarehouseScada.Web.Services;
 
@@ -12,6 +13,7 @@ public sealed class MqttListener : BackgroundService
 
     private readonly LiveValueCache _cache;
     private readonly ActuatorStateCache _actuatorCache;
+    private readonly AlarmMonitor _alarms;
     private readonly IConfiguration _config;
     private readonly ILogger<MqttListener> _logger;
 
@@ -21,11 +23,13 @@ public sealed class MqttListener : BackgroundService
     public MqttListener(
         LiveValueCache cache,
         ActuatorStateCache actuatorCache,
+        AlarmMonitor alarms,
         IConfiguration config,
         ILogger<MqttListener> logger)
     {
         _cache = cache;
         _actuatorCache = actuatorCache;
+        _alarms = alarms;
         _config = config;
         _logger = logger;
     }
@@ -40,7 +44,7 @@ public sealed class MqttListener : BackgroundService
         var factory = new MqttClientFactory();
         using var client = factory.CreateMqttClient();
 
-        client.ApplicationMessageReceivedAsync += e =>
+        client.ApplicationMessageReceivedAsync += async e =>
         {
             try
             {
@@ -60,20 +64,21 @@ public sealed class MqttListener : BackgroundService
                             ChangedAtUtc = actPayload.ChangedAtUtc
                         });
                     }
-                    return Task.CompletedTask;
+                    return;
                 }
 
                 var data = JsonSerializer.Deserialize<MqttPayload>(json, JsonOptions);
                 if (data is not null)
                 {
-                    _cache.Update(new SensorReading(topic, data.Value, data.Unit, data.MeasuredAtUtc));
+                    var reading = new SensorReading(topic, data.Value, data.Unit, data.MeasuredAtUtc);
+                    _cache.Update(reading);
+                    await _alarms.CheckAsync(reading);
                 }
             }
             catch (Exception ex)
             {
                 _logger.LogWarning(ex, "Failed to parse MQTT message on topic {Topic}", e.ApplicationMessage.Topic);
             }
-            return Task.CompletedTask;
         };
 
         var options = new MqttClientOptionsBuilder()

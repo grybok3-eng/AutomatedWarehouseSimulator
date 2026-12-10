@@ -2,6 +2,7 @@ using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 using WarehouseScada.Web.Data;
+using WarehouseScada.Web.Notifications;
 using WarehouseScada.Web.Security;
 using WarehouseScada.Web.Services;
 
@@ -71,6 +72,12 @@ builder.Services.AddAuthorization(options =>
 builder.Services.AddSingleton<LiveValueCache>();
 builder.Services.AddSingleton<ActuatorStateCache>();
 builder.Services.AddSingleton<SchemeConfigService>();
+builder.Services.Configure<TelegramOptions>(builder.Configuration.GetSection("Telegram"));
+builder.Services.AddHttpClient();
+builder.Services.AddSingleton<INotificationChannel, TelegramChannel>();
+builder.Services.AddSingleton<INotificationChannel, LogChannel>();
+builder.Services.AddSingleton<NotificationService>();
+builder.Services.AddSingleton<AlarmMonitor>();
 builder.Services.AddHostedService<MqttListener>();
 
 var app = builder.Build();
