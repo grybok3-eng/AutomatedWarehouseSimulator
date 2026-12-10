@@ -222,7 +222,6 @@ C:\Users\avefa\Downloads\лукаш прикладне программуван�
 C:\Users\avefa\Downloads\лукаш прикладне программування\WarehouseScadaSolution\WarehouseScada.Web\obj\Debug\net9.0\compressed\yfc7ypekbg-mlv21k5csn.gz
 C:\Users\avefa\Downloads\лукаш прикладне программування\WarehouseScadaSolution\WarehouseScada.Web\obj\Debug\net9.0\compressed\8qoqywwzgx-61n19gt1b8.gz
 C:\Users\avefa\Downloads\лукаш прикладне программування\WarehouseScadaSolution\WarehouseScada.Web\obj\Debug\net9.0\compressed\3q0389j7a6-ss33dqo0m7.gz
-C:\Users\avefa\Downloads\лукаш прикладне программування\WarehouseScadaSolution\WarehouseScada.Web\obj\Debug\net9.0\compressed\tx14oxnshv-adzqkhfj0d.gz
 C:\Users\avefa\Downloads\лукаш прикладне программування\WarehouseScadaSolution\WarehouseScada.Web\obj\Debug\net9.0\compressed\u12m667xpy-xtxxf3hu2r.gz
 C:\Users\avefa\Downloads\лукаш прикладне программування\WarehouseScadaSolution\WarehouseScada.Web\obj\Debug\net9.0\compressed\3twlrc19lm-bqjiyaj88i.gz
 C:\Users\avefa\Downloads\лукаш прикладне программування\WarehouseScadaSolution\WarehouseScada.Web\obj\Debug\net9.0\compressed\xho1c0fdin-c2jlpeoesf.gz
@@ -295,4 +294,5 @@ C:\Users\avefa\Downloads\лукаш прикладне программуван�
 C:\Users\avefa\Downloads\лукаш прикладне программування\WarehouseScadaSolution\WarehouseScada.Web\obj\Debug\net9.0\WarehouseScada.Web.pdb
 C:\Users\avefa\Downloads\лукаш прикладне программування\WarehouseScadaSolution\WarehouseScada.Web\obj\Debug\net9.0\WarehouseScada.Web.genruntimeconfig.cache
 C:\Users\avefa\Downloads\лукаш прикладне программування\WarehouseScadaSolution\WarehouseScada.Web\obj\Debug\net9.0\ref\WarehouseScada.Web.dll
-C:\Users\avefa\Downloads\лукаш прикладне программування\WarehouseScadaSolution\WarehouseScada.Web\obj\Debug\net9.0\compressed\asyks1j3s0-12v2fpryyt.gz
+C:\Users\avefa\Downloads\лукаш прикладне программування\WarehouseScadaSolution\WarehouseScada.Web\obj\Debug\net9.0\compressed\asyks1j3s0-0ra43sl2zf.gz
+C:\Users\avefa\Downloads\лукаш прикладне программування\WarehouseScadaSolution\WarehouseScada.Web\obj\Debug\net9.0\compressed\tx14oxnshv-lkwchk57sb.gz

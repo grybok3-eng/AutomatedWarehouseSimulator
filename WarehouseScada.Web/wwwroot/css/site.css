@@ -110,3 +110,8 @@ body {
 .cal th { color: #888; font-weight: normal; }
 .cal .weekend { color: #c0392b; }
 .cal .today { background: #4a7a5a; color: #fff; font-weight: bold; }
+
+.sensor.alarm {
+  background: #ffd6d6;
+  outline: 2px solid #c0392b;
+}

@@ -8,6 +8,7 @@ function showReading(r) {
         } else {
             valEl.textContent = `${r.value} ${r.unit}`;
         }
+        el.classList.toggle('alarm', r.value > Number(el.dataset.max));
     }
 }
 

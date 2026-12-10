@@ -6,4 +6,5 @@ public sealed class SensorView
     public string Topic { get; set; } = "";
     public int X { get; set; }
     public int Y { get; set; }
+    public double Max { get; set; }
 }
